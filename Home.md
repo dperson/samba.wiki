@@ -26,5 +26,5 @@ Docker host has a folder `/shared` and should be accessible as `\\host_ip\share_
 `-p 137:137/udp -p 138:138/udp` _[optional] port bindings for 'nmbd' daemon to advertise the shares_  
 `-v /shared:/v_shared` _host folder `/shared` and where it will be mounted in the container `/v_shared`_  
 `-d dperson/samba` _container image_  
-`-s "share_name;/v_shared"` _`share name` and folder in container `/v_shared` to share_  
+`-s "share_name;/v_shared"` _the share name`share_name` and folder in container `/v_shared` to share_  
 `-n` _[optional] Start the 'nmbd' daemon to advertise the shares_
