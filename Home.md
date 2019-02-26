@@ -36,7 +36,7 @@ First create a separate network for docker. Where lan is your local network adap
 `sudo docker network create -d macvlan -o "parent=lan" --subnet=192.168.1.0/24 --ip-range=192.168.1.0/26 --gateway=192.168.1.1 docker_lan`
 
 Create the container using this new network, note that I'm not using any accounts as it seems my printer were unable to use authentication:
-`sudo docker run --network docker_lan -it --name samba -p 139:139 -p 445:445 -v /data/scan:/mnt/scan -d dperson/samba -p -s "scan;/mnt/scan;yes;no;yes;all" -g "min protocol = NT1"`
+`sudo docker run --network docker_lan -it --name samba -p 139:139 -p 445:445 -v /data/scan:/mnt/scan -d dperson/samba -p -s "scan;/mnt/scan;yes;no;yes;all" -g "server min protocol = NT1"`
 
 Inspect the container to get its IP-address and MAC-address:
 `sudo docker inspect samba`
