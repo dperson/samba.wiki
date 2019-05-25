@@ -73,7 +73,7 @@ networks:
 
 ## Specifying multiple users and/or shares
 
-If you wish to define multiple users and/or multiple shares, use the command statement. Note, docker only expects *one* `command` statement.
+If you wish to define multiple users and/or multiple shares, use the command statement. Note, you should only provide *one* `command` statement.
 
 Correct example:
 
