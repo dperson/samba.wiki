@@ -1,4 +1,4 @@
-# Sample `docker-compose.yml`
+## Sample `docker-compose.yml`
 
 ```yaml
 version: '3.4'
@@ -71,7 +71,7 @@ networks:
     default:
 ```
 
-# Specifying multiple users and/or shares
+## Specifying multiple users and/or shares
 
 If you wish to define multiple users and/or multiple shares, use the command statement. Note, docker only expects *one* `command` statement.
 
