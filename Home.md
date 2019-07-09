@@ -17,7 +17,7 @@ Docker host has a folder `/shared` and should be accessible as `\\host_ip\share_
 **Command:**  
 `docker run -it --name samba --restart always --net=host -p 139:139 -p 455:455 -p 137:137/udp -p 138:138/udp -v /shared:/v_shared -d dperson/samba -s "share;/v_shared" -n`  
 
-**Explaination:**  
+**Explanation:**  
 `docker run -it` _docker run interactive terminal_  
 `--name samba` _[optional] pick a name for our container_  
 `--restart always` _[optional] auto restart on reboot_  
